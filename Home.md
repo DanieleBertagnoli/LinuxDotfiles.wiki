@@ -1,0 +1,1 @@
+This project ships different dotfiles based on your system. Up to now only two systems are supported: **Ubuntu **and **Arch-based** installations. 
