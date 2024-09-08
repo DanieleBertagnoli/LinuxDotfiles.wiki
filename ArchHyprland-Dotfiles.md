@@ -1,6 +1,6 @@
 The Arch-based dotfiles will provide a minimal, yet beatifull Hyprland installation. 
 
-TODO picture
+
 
 # Supported platforms
 The platform currently supported are:
