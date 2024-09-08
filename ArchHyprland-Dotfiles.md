@@ -32,6 +32,8 @@ These are the main components that will be installed:
 - `gnome-keyring`: A password and secret management service, used to store credentials securely.
 - `gtk3` and `gtk4`: Libraries used for building graphical user interfaces, ensuring compatibility with a wide range of applications.
 - `dunst`: A lightweight and customizable notification daemon.
+- `qiv`: Image viewer based on GTK.
+- `vlc`: Video viewer.
 
 and few other minors packages. We also ship a small set of wallpapers that will be installed in ~/Pictures/Wallpapers.
 
