@@ -1,6 +1,9 @@
+![hyprland-showcase](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/hyprland_showcase.jpg)
+
+![hyprland-showcase](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/hyprland_showcase_2.jpg)
+> These screenshot have been taken using EndevourOS as base installation system.
+
 The Arch-based dotfiles will provide a minimal, yet beatifull Hyprland installation. 
-
-
 
 # Supported platforms
 The platform currently supported are:
