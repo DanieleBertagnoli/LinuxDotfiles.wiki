@@ -1,6 +1,6 @@
-This project ships different dotfiles based on your system. Up to now only two systems are supported: **Ubuntu** and **Arch-based** installations. 
+This project includes different dotfiles based on your system. Currently, only two systems are supported: **Ubuntu** and **Arch-based** installations.
 
-I'll try to keep the wiki updated as much as possible. However, you can always open a new issue o contact me via email for any doubt.
+I'll do my best to keep the wiki as updated as possible. However, if you have any questions, feel free to open a new issue or contact me via email.
 
 ![hyprland-showcase](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/hyprland_showcase.jpg)
-> This screenshot has been taken using the ArchHyprland dotfiles and EndevourOS as base system.
+> This screenshot was taken using the ArchHyprland dotfiles with EndevourOS as the base system.
