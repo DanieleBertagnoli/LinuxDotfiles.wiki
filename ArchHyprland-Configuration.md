@@ -30,6 +30,10 @@ Rofi is the application launcher that is shipped with the repo, you can modify t
 
 Check out the [Official Rofi Documentation](https://davatorium.github.io/rofi/).
 
+![rofi-showcase](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/rofi_showcase.jpg)
+
+![rofi-showcase](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/rofi_showcase_2.jpg)
+
 # SDDM
 Unlike the other modules, in the `~/.config/sddm` folder you can find two files that are not directly linked to the SDDM behavior. Indeed, even modifying these two files, SDDM will ignore these changes. 
 
@@ -43,6 +47,9 @@ sddm-greeter --test-mode --theme /usr/share/sddm/themes/YOUR_THEME_FOLDER
 ```
 
 If SDDM is not showing and/or some messages are popping out, try to solve them before restarting the system.
+
+![sddm-showcase](https://www.arcolinux.info/wp-content/uploads/2021/03/sugar-candy.jpg)
+> This image has been taken from internet as the screenshot command cannot be executed when not logged in.
 
 # Starship
 Starship is used as prompt modifier, you can edit its configuration by updating `~/.config/starship.toml`.
@@ -79,3 +86,4 @@ To modify the waybar configuration (i.e. the widget placing) just edit the `them
 # Wlogout
 Wlogout module is used to provide a simple logout menu when pressing on the power button in the waybar. If you want to change the style of the menu, just edit the `style.css` file.
 
+![wlogout-showcase](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/wlogout_showcase.jpg)
