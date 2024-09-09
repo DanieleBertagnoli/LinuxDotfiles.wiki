@@ -26,8 +26,8 @@ These are the main components that will be installed:
 - `waypaper`: Another wallpaper manager for Wayland, supporting multiple monitors.
 - `wlogout`: A logout menu for Wayland environments.
 - `sddm`: Simple Desktop Display Manager, used to start and manage sessions.
-- `alacritty`: A fast, GPU-accelerated terminal emulator that is minimalistic and configurable.
-- `nautilus`: The default file manager for GNOME, providing a graphical interface for file management.
+- `alacritty` / `kitty` / `zsh`: Terminal emulators that you can easily install.
+- `nautilus` / `dolphin`: Filemanager available during the installation.
 - `starship`: A customizable prompt for any shell, displaying useful information in the command-line interface.
 - `hypridle`: A utility for managing screen idle states in Hyprland, useful for power management.
 - `rofi-wayland`: A window switcher, application launcher, and dmenu replacement built for Wayland.
