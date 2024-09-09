@@ -86,3 +86,8 @@ Waybar is shipped with two pre-defined themes found in `~/.config/waybar`, both 
 Wlogout provides a simple logout menu accessible via the power button on the Waybar. You can change its style by editing `style.css`.
 
 ![wlogout-showcase](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/wlogout_showcase.jpg)
+
+# Brave and Chromium
+These two browser whenever installed and then set as default browsers using `.config/dotfiles/scripts/applications.sh set browser YOUR_BROWSER` will be launched using the flags specified in `.config/YOUR_BROWSER-flags.conf`. 
+
+**IMPORTANT NOTE: Use this method to set the browser as defualt in this way also the waybar module will be updated changing the icon based on the selected browser. In this way the flags config file will be generated, the specified flags are used to ensure compatibility with wayland (avoiding glitches) and the two-fingers gestures**.
