@@ -80,7 +80,11 @@ Once generated the new color schemes, you find them in `~/.cache/wal` directory.
 For more information, visit the [Official PyWal Documentation](https://github.com/dylanaraps/pywal).
 
 # Waybar
-Waybar is shipped with two pre-defined themes found in `~/.config/waybar`, both sourced from the [ML4W repo](https://github.com/mylinuxforwork/dotfiles/tree/main/share/dotfiles/.config/waybar). You can create new modules by editing the `modules.json` file or creating a new theme folder. To modify widget placement, edit the `themes/config` file or create a new one, and update the `launch.sh` script accordingly.
+Waybar is shipped with one theme created by me. The theme is available in `~/.config/waybar/themes/`.
+
+You can either modify an existing theme or create a new one by creating a new folder in `~/.config/waybar/themes/MY_THEME`. I suggest to start from the shipped theme and then create your own style from there as it will be simpler. 
+
+To select the theme you must change the paths in `~/.config/waybar/launch.sh` that specifies the config and style sheet.
 
 # Wlogout
 Wlogout provides a simple logout menu accessible via the power button on the Waybar. You can change its style by editing `style.css`.
