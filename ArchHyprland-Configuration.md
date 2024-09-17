@@ -80,7 +80,7 @@ Once generated the new color schemes, you find them in `~/.cache/wal` directory.
 For more information, visit the [Official PyWal Documentation](https://github.com/dylanaraps/pywal).
 
 # Waybar
-Waybar is shipped with one theme created by me. The theme is available in `~/.config/waybar/themes/`.
+Waybar is shipped with two themes created by me. The themes are available in `~/.config/waybar/themes/`.
 
 You can either modify an existing theme or create a new one by creating a new folder in `~/.config/waybar/themes/MY_THEME`. I suggest to start from the shipped theme and then create your own style from there as it will be simpler. 
 
