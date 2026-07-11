@@ -34,11 +34,8 @@ These are the main components that will be installed:
 - `grim` and `slurp`: `grim` is a screenshot tool for Wayland, and `slurp` is used to select regions for screenshots.
 - `gnome-keyring`: A password and secret management service, used to store credentials securely.
 - `gtk3` and `gtk4`: Libraries for building graphical user interfaces, ensuring compatibility with a wide range of applications.
-- `dunst`: A lightweight and customizable notification daemon.
+- `swaync`: A lightweight and customizable notification daemon.
 - `qiv`: An image viewer based on GTK.
 - `vlc`: A video player.
 
 A few other minor packages will also be installed. Additionally, a small set of wallpapers will be added to `~/Pictures/Wallpapers`.
-
-# Changelogs
-Check the [CHANGELOG](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/CHANGELOG.md) file to stay updated.
