@@ -12,7 +12,7 @@ To assign the workspaces from 1 to 5 to the DP-3 monitor and the workspaces from
 ![hyprland-multi-monitors-workspaces](https://github.com/DanieleBertagnoli/LinuxDotfiles/blob/main/Images/multi_monitors_workspaces_conf.jpg)
  
 # Waybar Workspaces
-Once configured the workspaces in the hyprland configs, you may notice that the shown workspaces in the waybar are not those assigned to the one you provided in the hyprland configuration file. To adjust this, modify the `~/.config/waybar/themes/SELECTED_THEME/modules.json` file. In particular, set `all-outputs` to `false` and modify the `persistent-workspaces` part with the following synthax:
+Once configured the workspaces in the hyprland configs, you may notice that the shown workspaces in the waybar are not those assigned to the one you provided in the hyprland configuration file. To adjust this, modify the `~/.config/waybar/modules.json` file. In particular, set `all-outputs` to `false` and modify the `persistent-workspaces` part with the following synthax:
 
 ```
 ...
